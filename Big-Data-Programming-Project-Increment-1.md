@@ -22,7 +22,6 @@ We have created a account in Twitter Developers API, then we got API tokens and 
 
 ![](https://github.com/JagadeeshMaroju/BDP-Project/blob/master/Documentation/Collect_Tweets_1.PNG)
 
-* Storing the tweets into sqlite db
 
 ![](https://github.com/JagadeeshMaroju/BDP-Project/blob/master/Documentation/Collect_Tweets_2.PNG)
 
@@ -30,7 +29,7 @@ We have created a account in Twitter Developers API, then we got API tokens and 
 
 ![](https://github.com/JagadeeshMaroju/BDP-Project/blob/master/Documentation/Import_Tweets.PNG)
 
-* Collected around 40 million tweets.
+* Collected around 4 million tweets.
 
 * Imported the file into hdfs.
 
