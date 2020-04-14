@@ -115,5 +115,8 @@ Select count(*) from tweets where user_name like “%Donald J. Trump%”
 * We are also going to implement Spark sql, and query the data from dataframe.
 * we will implement sentiment analysis on the data.
 
-References
+### References:
 
+* https://towardsdatascience.com/twitter-data-collection-tutorial-using-python-3267d7cfa93e
+* https://hadoop.apache.org/docs/current/hadoop-project-dist/hadoop-hdfs/HDFSCommands.html
+* https://docs.cloudera.com/HDPDocuments/HDP3/HDP-3.1.0/migrating-data/content/hive_moving_data_from_hdfs_to_hive.html
