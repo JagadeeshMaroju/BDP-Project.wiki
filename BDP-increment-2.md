@@ -8,93 +8,99 @@ We are collecting twitter data using Twitter batch API using twitter developer a
 We have created a account in Twitter Developers API, then we got API tokens and credentials with which we downloaded the tweets using tweetpy and twitter streaming API in python and stored tweets into sqlite db.Imported the queries into csv file using python. Collected around 4 million tweets. Imported the csv file into HDFS. Visualized the csv data file in Hue. Processed the dataset using Hue by creating database& database table in hue and implemented various queries to get specific information on tweets. For next phases we are going to Implement solr& lucene on the data, create spark dataframes on CSV file and implement various transformations and actions on dataframes. We are also going to implement Spark sql, and query the data from dataframe.
 we will implement sentiment analysis on the data.
 
-## Analysis of Increment-1:
+## Analysis of Increment-2:
 
-We have created a account in Twitter Developers API, then we got API tokens and credentials with which we downloaded the tweets using tweetpy and twitter streaming API in python and stored tweets into sqlite db.Imported the queries into csv file using python. Collected around 4 million tweets. Imported the csv file into HDFS. Visualized the csv data file in Hue. Processed the dataset using Hue by creating database& database table in hue and implemented various queries to get specific information on tweets.
+We have created a account in Twitter Developers API, then we got API tokens and credentials with which we downloaded the tweets using tweetpy and twitter streaming API in python and stored tweets into sqlite db.Imported the queries into csv file using python. Collected around 4 million tweets. Imported the JSON file into HDFS. Visualized the csv data file in Hue. Processed the dataset using Hue by creating database& database table in hue and implemented various queries to get specific information on tweets.
+Dataset URL:[tweet-data](https://drive.google.com/open?id=18jn55iiWOOTp_1r_dPYG3PGkuSUxWnTp)
 
-## Implementation:
+## Implementation of increment-2:
 
-### Collect tweets:
+## Query Execution and Results:
 
-* Got developer access from twitter, then created an app to use their APIs.
-
-* Using tweepy and twitter streaming API collected tweets in python and below is the code.
-
-![](https://github.com/JagadeeshMaroju/BDP-Project/blob/master/Documentation/Collect_Tweets_1.PNG)
+### Executed and visualized totally 10 queries. 
 
 
-![](https://github.com/JagadeeshMaroju/BDP-Project/blob/master/Documentation/Collect_Tweets_2.PNG)
+### Query result in table form :
+Executed and visualized totally 10 queries. 
 
-* After storing the tweets into sqlite db importing them into csv file using below code.
+### All the spark sql queries for visualization are in one python file as shown : 
 
-![](https://github.com/JagadeeshMaroju/BDP-Project/blob/master/Documentation/Import_Tweets.PNG)
+![](https://github.com/JagadeeshMaroju/BDP-Project/blob/master/Phase%202-%20Spark%20DF%20Visualization/Documentation/Queries%20Code.png)
 
-* Collected around 4 million tweets.
+![](https://github.com/JagadeeshMaroju/BDP-Project/blob/master/Phase%202-%20Spark%20DF%20Visualization/Documentation/Queries%20Code%201.png)
 
-* Imported the file into hdfs.
+![](https://github.com/JagadeeshMaroju/BDP-Project/blob/master/Phase%202-%20Spark%20DF%20Visualization/Documentation/Queries%20Code%202.png)
 
-![](https://github.com/JagadeeshMaroju/BDP-Project/blob/master/Documentation/HDFS.png)
+![](https://github.com/JagadeeshMaroju/BDP-Project/blob/master/Phase%202-%20Spark%20DF%20Visualization/Documentation/Queries%20Code%203.png)
 
-![](https://github.com/JagadeeshMaroju/BDP-Project/blob/master/Documentation/HDFS%201.png)
-
-* Created a database and database table in hive and loaded the data into hive table.
-
-![](https://github.com/JagadeeshMaroju/BDP-Project/blob/master/Documentation/Hive%201.png)
+![](https://github.com/JagadeeshMaroju/BDP-Project/blob/master/Phase%202-%20Spark%20DF%20Visualization/Documentation/Queries%20Code%204.png)
 
 
-* Viewing data table in Hive.
+1). Tweets originated from Different sources using Pie Chart.
 
-![](https://github.com/JagadeeshMaroju/BDP-Project/blob/master/Documentation/Hive%202.png)
+Query result in table form :
 
-* Querying data from Hive Table:
+![](https://github.com/JagadeeshMaroju/BDP-Project/blob/master/Phase%202-%20Spark%20DF%20Visualization/Documentation/Query%201%20Result%20Data.png)
 
-**Query 1:**
-1.Basic query: total number of tweets using aggregate function
+![](https://github.com/JagadeeshMaroju/BDP-Project/blob/master/Phase%202-%20Spark%20DF%20Visualization/Documentation/Query%201%20Visualization.png)
+2) Query to display the Republicans with different ranges of polarity score using “Area plot”.
 
-* Select count(*) from tweets
+Result:
 
-![](https://github.com/JagadeeshMaroju/BDP-Project/blob/master/Documentation/Hive%20query%201.png)
+![](https://github.com/JagadeeshMaroju/BDP-Project/blob/master/Phase%202-%20Spark%20DF%20Visualization/Documentation/Query%202%20Result%20Data.png)
 
-2.Number of  positive tweets for republic party using polarity of sentimental analysis
-  
-select count(*) from tweets where text like "%Republican%" or text like '%Republics%' or text like '%GOP%' and polarity>0.5;
+Sentimental Analysis using TextBlob:
 
-![](https://github.com/JagadeeshMaroju/BDP-Project/blob/master/Documentation/Query%202.png)
+![](https://github.com/JagadeeshMaroju/BDP-Project/blob/master/Phase%202-%20Spark%20DF%20Visualization/Documentation/Query%202%20Visualization.png)
 
-3.Count of positive tweets on democrats using polarity of sentimental analysis object.
-select count(*) from tweets where text like "%democratic%" or text like "%Democrats%" and polarity>0.5;
+3). Tweets with 100% positivity( i.e polarity = 1) among Republicans and Democratic’s using 
+“Bar Chart”
 
-![](https://github.com/JagadeeshMaroju/BDP-Project/blob/master/Documentation/Query%203.png)
+![](https://github.com/JagadeeshMaroju/BDP-Project/blob/master/Phase%202-%20Spark%20DF%20Visualization/Documentation/Query%203%20Result%20Data.png)
 
+![](https://github.com/JagadeeshMaroju/BDP-Project/blob/master/Phase%202-%20Spark%20DF%20Visualization/Documentation/Query%203%20Visualization.png)
 
-4.Tweets which contains text of US president trump and with positive.
+4). Tweets collected from different languages using “Area plot”
 
-select count(*) from tweets where text like "%trump%" and polarity>0.5;
+![](https://github.com/JagadeeshMaroju/BDP-Project/blob/master/Phase%202-%20Spark%20DF%20Visualization/Documentation/Query%204%20Result%20Data.png)
 
-![](https://github.com/JagadeeshMaroju/BDP-Project/blob/master/Documentation/Query%204.png)
+![](https://github.com/JagadeeshMaroju/BDP-Project/blob/master/Phase%202-%20Spark%20DF%20Visualization/Documentation/Query%204%20Visualization.jpg)
 
-5.Count of tweets which are subjective towards democrats.
+5). Top 5 Countries with Highest number of Tweets using “Area Code”
 
-select count(*) from tweets where text like "%democratic%" or text like "%Democrats%" and subjectivity=1;
+![](https://github.com/JagadeeshMaroju/BDP-Project/blob/master/Phase%202-%20Spark%20DF%20Visualization/Documentation/Query%205%20Result%20Data.png)
 
-![](https://github.com/JagadeeshMaroju/BDP-Project/blob/master/Documentation/Query%205.png)
+![](https://github.com/JagadeeshMaroju/BDP-Project/blob/master/Phase%202-%20Spark%20DF%20Visualization/Documentation/Query%205%20Visualization.png)
 
-6.Details of tweet which has highest retweet count
-select text,user_location,polarity,subjectivity,retweet_count as ct from tweets order by ct desc limit 1;
+6). Comparing the Polarity of Tweets for Joe and Trump using “Line Graph”
 
-![](https://github.com/JagadeeshMaroju/BDP-Project/blob/master/Documentation/Query%206.png)
+![](https://github.com/JagadeeshMaroju/BDP-Project/blob/master/Phase%202-%20Spark%20DF%20Visualization/Documentation/Query%206%20Result%20Data.png)
 
-7.User which has highest follower
-select user_name,user_followers from tweets order by user_followers desc limit 1;
+![](https://github.com/JagadeeshMaroju/BDP-Project/blob/master/Phase%202-%20Spark%20DF%20Visualization/Documentation/Query%206%20Visualization.png)
 
-![](https://github.com/JagadeeshMaroju/BDP-Project/blob/master/Documentation/Query%207.png)
+7). Top 5 Users with highest number of tweets from the collected data .
 
+![](https://github.com/JagadeeshMaroju/BDP-Project/blob/master/Phase%202-%20Spark%20DF%20Visualization/Documentation/Query%207%20Result%20Data.png)
 
-8.Tweet by US president Donald Trump
+![](https://github.com/JagadeeshMaroju/BDP-Project/blob/master/Phase%202-%20Spark%20DF%20Visualization/Documentation/Query%207%20Visualization.png)
 
-Select count(*) from tweets where user_name like “%Donald J. Trump%”
+8). Top 5 users with maximum number of followers using “Line Graph”
 
-![](https://github.com/JagadeeshMaroju/BDP-Project/blob/master/Documentation/Query%208.png)
+![](https://github.com/JagadeeshMaroju/BDP-Project/blob/master/Phase%202-%20Spark%20DF%20Visualization/Documentation/Query%208%20Result%20Data.png)
+
+![](https://github.com/JagadeeshMaroju/BDP-Project/blob/master/Phase%202-%20Spark%20DF%20Visualization/Documentation/Query%208%20Visualization.png)
+
+9). Subjective tweets of Democratic and Republicans parties.
+
+![](https://github.com/JagadeeshMaroju/BDP-Project/blob/master/Phase%202-%20Spark%20DF%20Visualization/Documentation/Query%209%20Result%20Data.png)
+
+![](https://github.com/JagadeeshMaroju/BDP-Project/blob/master/Phase%202-%20Spark%20DF%20Visualization/Documentation/Query%209%20Visualization.png)
+
+10). Top 5 states in United states with highest number of tweets.
+
+![](https://github.com/JagadeeshMaroju/BDP-Project/blob/master/Phase%202-%20Spark%20DF%20Visualization/Documentation/Query%2010%20Result%20Data.png)
+
+![](https://github.com/JagadeeshMaroju/BDP-Project/blob/master/Phase%202-%20Spark%20DF%20Visualization/Documentation/Query%2010%20Visualization.png)
 
 ## Project Management:
 
@@ -114,8 +120,6 @@ Select count(*) from tweets where user_name like “%Donald J. Trump%”
 ### Work to be completed:
 
 * Loading data into solr and implement queries on the data in solr.
-
-
 
 ### References:
 
