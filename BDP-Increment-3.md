@@ -460,23 +460,23 @@ I read the json file of all the collected tweets and created a csv file with the
 
 ### Work Completed:
 
-* Twitter data batch download & documented his part-Jagadeesh Maroju
+* Twitter data batch download & documented his part-Jagadheesh Maroju
 * Data Cleanup and project implementation plan & documented his part- Paul Gomes
-* HDFS import and Hue Visualization and Hive import & documented his part- Hari Raju
+* HDFS import and Hue Visualization and Hive import & documented his part- Bollepalli Sai Prasad Raju
 * Hive Queries and report- Praveen Poluri
-* create spark dataframes on CSV file and implement various transformations and actions on dataframes.
-* implemented Spark sql queries and visualized the data queried.
-* Implemented Sentimental analysis using textbolb and visualized the results using Flask
-* Created a web application to view the visualizations.
-* Loaded data into solr and implemented queries on the data in solr. 
-* Created Dataframes and Graphframes on the twitter data, implemented various features of Graphframes.
+* create spark dataframes on CSV file and implement various transformations and actions on dataframes.- Jagadheesh Maroju
+* implemented Spark sql queries and visualized the data queried. - Jagadheesh Maroju
+* Implemented Sentimental analysis using textbolb and visualized the results using Flask- Bollepalli Sai Prasad Raju
+* Created a web application to view the visualizations. - Bollepalli Sai Prasad Raju
+* Loaded data into solr and implemented queries on the data in solr. - Paul Gomes
+* Created Dataframes and Graphframes on the twitter data, implemented various features of Graphframes. - Praveen Poluri
 
 ## Contributions:
 
-Jagadheesh Maroju -25%
-Bollepalli Sai Prasad Raju-25%
-Gomes Paul – 25%
-Poluri Praveen-25%
+*Jagadheesh Maroju -25%
+* Bollepalli Sai Prasad Raju-25%
+* Gomes Paul – 25%
+* Poluri Praveen-25%
 
 
 ## Conclusion:
