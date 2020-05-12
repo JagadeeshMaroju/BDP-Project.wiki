@@ -1,4 +1,4 @@
-# Solr
+## Solr
 
 ## Introduction
 
