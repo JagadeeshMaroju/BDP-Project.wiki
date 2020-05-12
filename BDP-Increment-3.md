@@ -454,7 +454,40 @@ I read the json file of all the collected tweets and created a csv file with the
 
 ![](https://github.com/JagadeeshMaroju/BDP-Project/blob/master/Documentation/Images/MLib/Label-Propagation.JPG)
 
+## Project Management:
+
+### Implementation status report:
+
+### Work Completed:
+
+* Twitter data batch download & documented his part-Jagadeesh Maroju
+* Data Cleanup and project implementation plan & documented his part- Paul Gomes
+* HDFS import and Hue Visualization and Hive import & documented his part- Hari Raju
+* Hive Queries and report- Praveen Poluri
+* create spark dataframes on CSV file and implement various transformations and actions on dataframes.
+* implemented Spark sql queries and visualized the data queried.
+* Implemented Sentimental analysis using textbolb and visualized the results using Flask
+* Created a web application to view the visualizations.
+* Loaded data into solr and implemented queries on the data in solr. 
+* Created Dataframes and Graphframes on the twitter data, implemented various features of Graphframes.
+
+## Contributions:
+
+Jagadheesh Maroju -25%
+Bollepalli Sai Prasad Raju-25%
+Gomes Paul – 25%
+Poluri Praveen-25%
+
+
 ## Conclusion:
 
 Collected Twitter data using hashtags #Democrats, #Republicans and loaded into hadoop and ran hive queries to get information on particular topic, exported tweets file to solar and queried using it, implemented sentimental analysis, built dataframes on the data, queried using sparksql, created graphs on the datframes and implemented various operations using Graphframes.
+
+## References:
+
+* https://lucene.apache.org/solr/resources.html#tutorials
+* https://databricks.com/blog/2016/03/03/introducing-graphframes.html
+* https://towardsdatascience.com/graphframes-in-jupyter-a-practical-guide-9b3b346cebc5
+
+
 
